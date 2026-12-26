@@ -1,7 +1,11 @@
 {
   "licensedHashes": {
     "029ce12a89d8d27a5b4173b08a81cb934fbd5f5f6ef0bfdd8a11b7bfb72fbddd": 1,
-    "315613ec68018ffe4c2abdca905fcdf22e198dae32a227b243130fb2e1458f80": 1,
+    "315613ec68018ffe4c2abdca905fcdf22e198dae32a227b243130fb2e1458f80": {
+      "licensed": 3,
+      "startDate": "2026-11-20",
+      "accessDays": 7
+    },
     "eafa3a1330d98912b5dc84ecca03852fea9cb5b61c343d372f358686c8da38d3": 1,
     "32a4948ae3a2a7c5d6e023a4ce6142bd0991c8819cca35dfb4f87375a3849043": 1,
     "86485a91e6d41f8d693d775d8d17381ba1bbec5bb712ab8b0cbd1ed08c6eef76": 1,
